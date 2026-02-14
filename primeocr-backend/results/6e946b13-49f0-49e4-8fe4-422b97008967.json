@@ -1,0 +1,80 @@
+{
+  "document_id": "6e946b13-49f0-49e4-8fe4-422b97008967",
+  "document_type": "Unknown Document",
+  "confidence_score": 0.0,
+  "extracted_data": {
+    "entities": [],
+    "form_data": {
+      "customerName": {
+        "value": "",
+        "confidence": {
+          "level": "low",
+          "score": 0
+        }
+      },
+      "dateOfBirth": {
+        "value": "",
+        "confidence": {
+          "level": "low",
+          "score": 0
+        }
+      },
+      "nationalId": {
+        "value": "",
+        "confidence": {
+          "level": "low",
+          "score": 0
+        }
+      },
+      "phoneNumber": {
+        "value": "",
+        "confidence": {
+          "level": "low",
+          "score": 0
+        }
+      },
+      "email": {
+        "value": "",
+        "confidence": {
+          "level": "low",
+          "score": 0
+        }
+      },
+      "address": {
+        "value": "",
+        "confidence": {
+          "level": "low",
+          "score": 0
+        }
+      },
+      "accountNumber": {
+        "value": "",
+        "confidence": {
+          "level": "low",
+          "score": 0
+        }
+      },
+      "amount": {
+        "value": "",
+        "confidence": {
+          "level": "low",
+          "score": 0
+        }
+      },
+      "organization": {
+        "value": "",
+        "confidence": {
+          "level": "low",
+          "score": 0
+        }
+      }
+    }
+  },
+  "raw_text": "",
+  "processing_metadata": {
+    "ocr_engine": "tesseract",
+    "processed_at": "2026-02-14T21:17:43.669287",
+    "pages_processed": 1,
+    "processing_time_ms": 12
+  }
+}
